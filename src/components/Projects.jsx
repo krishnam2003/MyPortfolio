@@ -1,9 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import projectImage from '../assets/Screenshot 2025-11-11 185923.png';
-import projectImage2 from '../assets/Screenshot 2024-12-19 225711.png';
 import projectImage3 from '../assets/Screenshot 2025-10-16 222200.png';
 import projectImage4 from '../assets/image1.png';
+import projectImage2 from '../assets/Screenshot 2024-12-19 225147.png';
 const Projects = () => {
   const projects = [
     {
