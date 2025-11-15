@@ -34,7 +34,7 @@ const Projects = () => {
       title: "MyPortfolio",
       description: "A personal portfolio website showcasing my projects, skills, and experience as a full-stack developer.",
       technologies: ["ReactJs", "JavaScript", "EmailJs", "Tailwind CSS", "Google Drive"],
-      demoLink: "#",
+      demoLink: "https://my-portfolio-7j.vercel.app",
       codeLink: "https://github.com/krishnam2003/MyPortfolio",
       image: projectImage4
     }
